@@ -1,0 +1,12 @@
+{
+  "compilerOptions": {
+    "allowJs": true,
+    "checkJs": false,
+    "jsx": "react-native",
+    "paths": {
+      "@/*": ["./src/*"]
+    }
+  },
+  "include": ["index.js", "App.jsx", "src/**/*.js", "src/**/*.jsx"],
+  "exclude": ["node_modules", ".expo", "dist", "build"]
+}
